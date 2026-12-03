@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "username":"Lojin",
+    "password":"1233345"
+  },
+  {
+    "id": 2,
+    "username": "Lojin",
+    "password": "12345",
+    "email": "lojin@gmail.com",
+    "age": "30"
+  },
+  {
+    "id": 3,
+    "username": "Ali",
+    "password": "454545",
+    "email": "ali@gmail.com"
+  },
+  {
+    "id": 4,
+    "username": "Lojiiin",
+    "password": "12345",
+    "email": "lojiiin@gmail.com"
+  }
+]
